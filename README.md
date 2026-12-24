@@ -6,6 +6,8 @@ A 43-second product film rendered entirely from TypeScript: 1,281 frames at 1920
 from one command. No video footage, screen recordings or After Effects project went into it. Every frame is a pure
 function of its number.
 
+https://github.com/user-attachments/assets/33edd202-d95f-4881-8386-cfc5b57fd497
+
 Fork it and make it yours. If you are a coding agent, start with [AGENTS.md](AGENTS.md).
 
 It is a study: a shot-for-shot recreation in code of the launch film for the design tool Wonder, made to learn how that
